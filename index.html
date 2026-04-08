@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>闪耀翻翻乐 - 极致记忆挑战</title>
+    <meta name="description" content="一款精美的网页版翻翻乐记忆游戏，挑战你的脑力极限。">
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入 Google Fonts 提升质感 -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs"></div>
+    
+    <main class="game-container">
+        <header class="game-header">
+            <h1>闪耀<span>翻翻乐</span></h1>
+            <div class="stats-container">
+                <div class="stat-card">
+                    <span class="stat-label">时间</span>
+                    <span id="timer" class="stat-value">00:00</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">次数</span>
+                    <span id="moves" class="stat-value">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">匹配</span>
+                    <span id="score" class="stat-value">0/8</span>
+                </div>
+            </div>
+        </header>
+
+        <section id="game-board" class="game-board">
+            <!-- 卡片将由 JavaScript 动态生成 -->
+        </section>
+
+        <footer class="game-controls">
+            <button id="restart-btn" class="glass-btn">重新开始</button>
+        </footer>
+    </main>
+
+    <!-- 游戏结束模态框 -->
+    <div id="win-modal" class="modal">
+        <div class="modal-content glass">
+            <h2>太棒了！</h2>
+            <p>你完成了所有匹配！</p>
+            <div class="final-stats">
+                <p>耗时: <span id="final-time">--</span></p>
+                <p>步数: <span id="final-moves">--</span></p>
+            </div>
+            <button id="play-again-btn" class="primary-btn">再玩一次</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
